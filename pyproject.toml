@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "tqdm>=4.70.2",
+]
 
 [project.scripts]
 calculator-pkg-ex-cat-6848 = "calculator_pkg_ex_cat_6848.__main__:main"
